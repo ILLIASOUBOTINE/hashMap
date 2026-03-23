@@ -1,15 +1,12 @@
 package org.example;
 
 import org.example.module1.HashMapCustomer;
+import org.example.module1.MapCustom;
 
-import java.util.HashMap;
-import java.util.Map;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        HashMapCustomer<String, String> map = new HashMapCustomer<>(4);
+        MapCustom<String, String> map = new HashMapCustomer<>(3);
         System.out.println(map.put("A", "A1"));
         System.out.println(map.put("B", "B1"));
         System.out.println(map.put("C", "C1"));
